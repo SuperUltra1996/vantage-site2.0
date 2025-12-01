@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vantage Digital | Automated Business Growth</title>
+    <style>
+        :root {
+            --primary: #0F172A; /* Navy */
+            --accent: #3B82F6; /* Electric Blue */
+            --text: #F8FAFC;
+            --gray: #94A3B8;
+        }
+        body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background-color: var(--primary); color: var(--text); line-height: 1.6; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Nav */
+        nav { padding: 20px 0; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1E293B; }
+        .logo { font-weight: 800; font-size: 1.5rem; letter-spacing: -1px; }
+        .logo span { color: var(--accent); }
+        .btn { background: var(--accent); color: white; padding: 10px 25px; text-decoration: none; border-radius: 5px; font-weight: 600; transition: 0.3s; }
+        .btn:hover { opacity: 0.9; transform: translateY(-2px); }
+
+        /* Hero */
+        .hero { text-align: center; padding: 100px 20px; background: radial-gradient(circle at center, #1e293b 0%, #0F172A 70%); }
+        h1 { font-size: 3.5rem; margin-bottom: 20px; line-height: 1.1; }
+        .sub { font-size: 1.25rem; color: var(--gray); max-width: 600px; margin: 0 auto 40px; }
+        
+        /* Services */
+        .section-title { text-align: center; font-size: 2rem; margin-top: 80px; margin-bottom: 40px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding-bottom: 80px; }
+        .card { background: #1E293B; padding: 30px; border-radius: 10px; border: 1px solid #334155; transition: 0.3s; }
+        .card:hover { border-color: var(--accent); }
+        .card h3 { color: var(--accent); margin-top: 0; }
+        .price { font-size: 1.5rem; font-weight: bold; margin: 15px 0; display: block; }
+        .target { font-size: 0.9rem; color: var(--gray); text-transform: uppercase; letter-spacing: 1px; }
+
+        /* Partner Section */
+        .partner-banner { background: linear-gradient(90deg, #1E293B 0%, #0F172A 100%); border: 1px solid var(--accent); padding: 50px; text-align: center; border-radius: 15px; margin-bottom: 80px; }
+        
+        /* Footer */
+        footer { text-align: center; padding: 40px; color: var(--gray); font-size: 0.9rem; border-top: 1px solid #1E293B; }
+
+        /* Mobile */
+        @media (max-width: 768px) { h1 { font-size: 2.5rem; } }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <nav>
+            <div class="logo">VANTAGE<span>DIGITAL</span></div>
+            <a href="mailto:vantagedigital.hq@gmail.com" class="btn">Book Intro Call</a>
+        </nav>
+
+        <section class="hero">
+            <h1>We Turn "Busy Work"<br>Into <span style="color:var(--accent)">Revenue.</span></h1>
+            <p class="sub">Stop missing calls, chasing bad leads, and wasting hours on admin. We install AI workers to run your business 24/7.</p>
+            <a href="mailto:vantagedigital.hq@gmail.com" class="btn">Get Your Audit</a>
+        </section>
+
+        <h2 class="section-title">Our Engines</h2>
+        
+        <div class="grid">
+            <div class="card">
+                <span class="target">For Trades & Home Services</span>
+                <h3>The Capture System</h3>
+                <p>Never lose a job because you were on a ladder. We auto-text missed calls instantly and capture the lead.</p>
+                <span class="price">$497 <span style="font-size:0.9rem; color:var(--gray)">/ one-time</span></span>
+            </div>
+
+            <div class="card">
+                <span class="target">For Professional Services</span>
+                <h3>The Gatekeeper</h3>
+                <p>Stop talking to tire-kickers. Our AI Chatbot qualifies leads on your site before they ever hit your calendar.</p>
+                <span class="price">$597 <span style="font-size:0.9rem; color:var(--gray)">/ one-time</span></span>
+            </div>
+
+            <div class="card">
+                <span class="target">For Local Lifestyle</span>
+                <h3>The Reactivator</h3>
+                <p>Got a list of old leads? We launch SMS campaigns to fill your calendar in 48 hours.</p>
+                <span class="price">$297 <span style="font-size:0.9rem; color:var(--gray)">+ Performance</span></span>
+            </div>
+        </div>
+
+        <div class="partner-banner">
+            <h2>Looking for Income?</h2>
+            <p style="max-width: 600px; margin: 10px auto 30px; color: var(--gray);">
+                Join the Vantage Partner Program. Connect us with local business owners who need these systems. 
+                You make the intro, we do the work.
+            </p>
+            <span style="font-size: 1.2rem; font-weight: bold; color: var(--accent);">Earn 20% Commission Per Deal</span>
+            <br><br>
+            <a href="mailto:vantagedigital.hq@gmail.com?subject=Partner Program Inquiry" style="color: white; text-decoration: underline;">Apply to be a Partner &rarr;</a>
+        </div>
+
+        <footer>
+            &copy; 2025 Vantage Digital. Built for Speed.
+        </footer>
+    </div>
+
+</body>
+</html>
